@@ -5,3 +5,10 @@ functions = "netlify/functions"
 
 [build.environment]
 NODE_VERSION = "22"
+
+# Page d'accueil : la version 3D (Tana monde ouvert)
+[[redirects]]
+from = "/"
+to = "/tana-3d/index.html"
+status = 200
+force = true

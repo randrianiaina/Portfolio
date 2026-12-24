@@ -15,6 +15,54 @@ export type PortfolioProject = {
 
 export const projects: PortfolioProject[] = [
   {
+    name: "Standard IA vocal — appels entrants et sortants",
+    nameEn: "AI voice switchboard — inbound and outbound calls",
+    category: "ia",
+    label: "VOIX · IA · TÉLÉPHONIE",
+    labelEn: "VOICE · AI · TELEPHONY",
+    description:
+      "Mise en place d’un standard vocal IA qui répond aux appels entrants, recueille et qualifie la demande, et passe des appels sortants. Branché sur la téléphonie et le CRM, avec passage à un humain quand c’est nécessaire.",
+    descriptionEn:
+      "Set-up of an AI voice switchboard that answers inbound calls, collects and qualifies requests, and places outbound calls. Connected to the telephony and the CRM, with hand-off to a human when needed.",
+    stack: ["Agent vocal IA", "SIP", "Asterisk", "STT · TTS", "CRM"],
+  },
+  {
+    name: "Téléphonie VoIP de A à Z",
+    nameEn: "End-to-end VoIP telephony",
+    category: "infra",
+    label: "VOIP · INFRASTRUCTURE",
+    labelEn: "VOIP · INFRASTRUCTURE",
+    description:
+      "Mise en place complète de la téléphonie : numéros et trunk SIP, serveur Asterisk, routage et files d’attente, postes des téléopérateurs, renvois et couplage avec le CRM.",
+    descriptionEn:
+      "Complete telephony set-up: numbers and SIP trunk, Asterisk server, routing and queues, agent workstations, call forwarding and CRM integration.",
+    stack: ["VoIP", "SIP", "Asterisk", "Ringover", "CRM"],
+  },
+  {
+    name: "Assistant mobile IA — agenda, e-mails et SMS",
+    nameEn: "AI mobile assistant — calendar, e-mail and SMS",
+    category: "product",
+    label: "MOBILE · IA",
+    labelEn: "MOBILE · AI",
+    description:
+      "Application mobile couplée à l’IA pour gérer l’agenda et les e-mails, envoyer des SMS et analyser les messages reçus.",
+    descriptionEn:
+      "AI-powered mobile app to manage the calendar and e-mail, send SMS and analyse incoming SMS.",
+    stack: ["Application mobile", "IA", "Agenda", "E-mail", "SMS"],
+  },
+  {
+    name: "Automatisation IA",
+    nameEn: "AI automation",
+    category: "ia",
+    label: "IA · AUTOMATISATION",
+    labelEn: "AI · AUTOMATION",
+    description:
+      "Automatisation de tâches métier répétitives avec l’IA, pour faire gagner du temps aux équipes.",
+    descriptionEn:
+      "Automation of repetitive business tasks with AI, to save teams time.",
+    stack: ["IA", "Automatisation", "API", "Workflows"],
+  },
+  {
     name: "Wizi Learn",
     nameEn: "Wizi Learn",
     category: "product",
